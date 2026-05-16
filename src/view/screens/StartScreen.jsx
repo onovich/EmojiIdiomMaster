@@ -10,10 +10,10 @@ export function StartScreen({ onStart }) {
 
       <div className="text-center space-y-2">
         <h1 className="text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-br from-indigo-400 via-purple-400 to-pink-400 drop-shadow-md">
-          对位强迫症版
+          Emoji 猜成语
         </h1>
         <p className="text-indigo-200/80 font-medium tracking-widest text-sm mt-4 bg-slate-900/50 py-1 px-3 rounded-full border border-slate-800">
-          严格字字对应 / 绝对不含汉字
+          30 秒限时挑战
         </p>
       </div>
 
