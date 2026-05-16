@@ -22,7 +22,8 @@ Emoji Idiom Master is a mobile-first emoji-to-idiom reaction game rebuilt from a
 
 ## Deployment
 - GitHub Pages is configured through .github/workflows/deploy.yml with the Vite base path set to /EmojiIdiomMaster/.<br/>**GitHub Pages 已通过 .github/workflows/deploy.yml 配置，且 Vite 的 base 路径已设置为 /EmojiIdiomMaster/。**
-- Expected Pages URL: https://onovich.github.io/EmojiIdiomMaster/.<br/>**预期的 Pages 地址为：https://onovich.github.io/EmojiIdiomMaster/。**
+- Expected Pages URL: https://onovich.github.io/EmojiIdiomMaster/<br/>**预期的 Pages 地址为：https://onovich.github.io/EmojiIdiomMaster/**
+- On the current GitHub account, that URL may resolve through the account-level custom domain while keeping the repository subpath.<br/>**在当前 GitHub 账号下，这个地址可能会通过账号级自定义域名解析，但仍保持仓库子路径不变。**
 - Repository settings must use GitHub Actions as the Pages source.<br/>**仓库设置中的 Pages Source 需要切换为 GitHub Actions。**
 
 ## Source Material
